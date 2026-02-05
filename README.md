@@ -16,14 +16,11 @@ Mac에서 Claude Code 세션 중 자동으로 활성 창 스크린샷을 촬영�
 | `/start-screenshot` | 스크린샷 캡처 활성화 |
 | `/stop-screenshot` | 스크린샷 캡처 비활성화 |
 
-스크린샷 활성화 상태는 `C:\Screenshots\.screenshot_enabled` 파일로 관리됩니다.
-- 파일 존재 = 활성화
-- 파일 없음 = 비활성화
 
 ## 스크린샷 저장 위치
 
-- 기본 경로: `C:\Screenshots`
-- 세션별 폴더: `C:\Screenshots\<session_id>\`
+- 기본 경로: `그림 > ClaudeScreenshots`
+- 세션별 폴더: `그림 > ClaudeScreenshots\<session_id>\`
 - 파일명 형식: `screenshot_yyyyMMdd_HHmmss_fff.jpg`
 
 ## 요구사항
@@ -62,6 +59,7 @@ Mac에서 Claude Code 세션 중 자동으로 활성 창 스크린샷을 촬영�
 ## 라이선스
 
 MIT License - 자유롭게 사용, 수정, 배포할 수 있습니다.
+
 
 
 
