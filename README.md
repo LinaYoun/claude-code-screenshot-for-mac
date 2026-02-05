@@ -1,6 +1,6 @@
 # Auto Screenshot Plugin
 
-Windows에서 Claude Code 세션 중 자동으로 활성 창 스크린샷을 촬영하는 플러그인입니다.
+Mac에서 Claude Code 세션 중 자동으로 활성 창 스크린샷을 촬영하는 플러그인입니다.
 
 ## 기능
 
@@ -28,8 +28,7 @@ Windows에서 Claude Code 세션 중 자동으로 활성 창 스크린샷을 촬
 
 ## 요구사항
 
-- Windows OS
-- PowerShell (기본 설치됨)
+- MacOS
 
 ## 설치
 
@@ -37,17 +36,9 @@ Windows에서 Claude Code 세션 중 자동으로 활성 창 스크린샷을 촬
 
 ```bash
 # 마켓플레이스 추가
-/plugin marketplace add https://github.com/LinaYoun/auto-screenshot.git
+/plugin marketplace add https://github.com/LinaYoun/cladue-code-screenshot-for-mac.git
 ```
 
-### 로컬 설치
-
-이 플러그인이 포함된 프로젝트에서 Claude Code를 실행하면 자동으로 활성화됩니다.
-
-또는 다음 명령으로 플러그인 디렉토리를 지정하여 사용:
-```bash
-claude --plugin-dir /path/to/screenshot-hooks/.claude-plugin
-```
 
 ## 파일 구조
 
@@ -72,4 +63,5 @@ claude --plugin-dir /path/to/screenshot-hooks/.claude-plugin
 ## 라이선스
 
 MIT License - 자유롭게 사용, 수정, 배포할 수 있습니다.
+
 
