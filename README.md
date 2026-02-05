@@ -60,6 +60,15 @@ Mac에서 Claude Code 세션 중 자동으로 활성 창 스크린샷을 촬영�
 
 MIT License - 자유롭게 사용, 수정, 배포할 수 있습니다.
 
+## Contributors
+
+| Name | Role |
+|------|------|
+| Rose Youn | 마켓 플레이스에 배포, 설계 |
+| siungryu(https://github.com/siungryu) | 맥 용으로 변환 |
+
+
+
 
 
 
