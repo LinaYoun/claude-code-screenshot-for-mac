@@ -35,8 +35,7 @@ Mac에서 Claude Code 세션 중 자동으로 활성 창 스크린샷을 촬영�
 ### 마켓플레이스를 통한 설치 (권장)
 
 ```bash
-# 마켓플레이스 추가
-/plugin marketplace add https://github.com/LinaYoun/cladue-code-screenshot-for-mac.git
+/plugin marketplace add https://github.com/LinaYoun/claude-code-screenshot-for-mac.git 
 ```
 
 
@@ -63,5 +62,6 @@ Mac에서 Claude Code 세션 중 자동으로 활성 창 스크린샷을 촬영�
 ## 라이선스
 
 MIT License - 자유롭게 사용, 수정, 배포할 수 있습니다.
+
 
 
