@@ -1,0 +1,16 @@
+{
+  "name": "claude-code-screenshot-for-mac",
+  "version": "1.0.0",
+  "description": "AAutomatically take screenshot claude codde screen.",
+  "author": {
+    "name": "Rose Youn",
+    "email": "0sulemi0@gmail.com"
+  },
+  "homepage": "https://github.com/LinaYoun/laude-code-screenshot-for-mac.git",
+  "repository": "https://github.com/LinaYoun/laude-code-screenshot-for-mac.git",
+  "license": "MIT",
+  "keywords": ["screenshot", "windows", "automation", "productivity"],
+  "hooks": "./hooks/hooks.json"
+}
+
+

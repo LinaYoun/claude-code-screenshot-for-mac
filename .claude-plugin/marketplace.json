@@ -1,0 +1,24 @@
+{
+  "name": "Rose-ClaudeCode-Screenshot",
+  "owner": {
+    "name": "Rose",
+    "email": "0sulemi0@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "claude-code-screenshot-for-mac",
+      "source": {
+        "source": "github",
+        "repo":  "LinaYoun/claude-code-screenshot-for-mac"
+      },
+      "description": "Automatically take screenshot claude codde screen.",
+      "version": "1.0",
+      "author": {
+        "name": "Rose"
+      }
+    }
+  ]
+
+}
+
+
